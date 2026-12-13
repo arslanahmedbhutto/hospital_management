@@ -2,8 +2,6 @@
 
 from hospital import Hospital
 
-import utils.transport
-import utils.session
 hospital = Hospital()
 
 while True:
